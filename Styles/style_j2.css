@@ -1,0 +1,106 @@
+*
+{
+box-sizing: border-box;
+}
+/* Sélecteur de balise */
+p { color: #30b726;}
+h1 { color: blueviolet;}
+h2 {color: blue;}
+h3 {color: aquamarine;}
+ul{color :blueviolet;}
+ol{color:chartreuse;}
+th {color:yellowgreen;}
+td {color: orchid;  }
+
+/* Sélécteur de classe */
+.intro 
+{ 
+  font-size: 1.2em;
+}
+
+/* Sélecteur de sous class */
+.intro.back 
+{ 
+  background-color: blue;
+}
+
+/*Sélecteur d'identifiant */
+#photo-profil
+{ 
+border-radius: 50%;
+width: 200px;
+height: 200px;
+object-fit: cover;
+}
+
+header
+{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+nav
+{
+justify-content: flex-end;
+}
+
+/* Sélecteur descendant */
+nav ul 
+{ 
+  display : flex;
+  flex-direction: row;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+}
+
+body
+{
+  font-family: "Inter", sans-serif;
+  font-size: larger;
+  font-weight: 500;
+  text-align: justify;
+  line-height: 150%;
+  letter-spacing: 0.2cap;
+}
+
+h1, h2, h3 
+{
+  font-family: "Playfair Display", serif;
+}
+section
+{
+    background-color: #f0f0f0;
+    padding : 20px;
+    margin : 10px;
+    border : 2px solid #333;
+    border-radius : 8px;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #0955a2;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+#presentation{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
